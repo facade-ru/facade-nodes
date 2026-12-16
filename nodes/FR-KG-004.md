@@ -1,23 +1,16 @@
-# Верхний откос окна
+**[FACADE.RU](https://www.facade.ru/) · Инженерная библиотека вентилируемых фасадов**
 
-[FACADE.RU](https://www.facade.ru/) · [Керамогранит](../README.md) / Окна и витражи · `FR-KG-004`
+# FR-KG-004. Верхний откос окна
+
+[Керамогранит](../README.md) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+
+Разбор подготовлен **FACADE.RU** по технической документации производителей.
+
+Проектирование, комплектация и монтаж вентилируемых фасадов — [www.facade.ru](https://www.facade.ru/)
 
 ## Где посмотреть разрез над окном с керамогранитной облицовкой?
 
 Начните с положения рамы. Здесь собраны верхние примыкания для блока в проёме и отдельные исполнения других систем. На вертикальном разрезе видны верх рамы, обрамление и нижний край расположенной выше плиты.
-
-## Оригиналы
-
-| Система или источник | Что показано | Лист или стр. издания | PDF |
-| --- | --- | ---: | ---: |
-| VFH Ceramics | Блок в проёме, Light, стандартный короб, видимые кляммеры | стр. 266 | [стр. 267 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=267) |
-| VIOLENT-01 | Узел 9.1. Верх проёма с нащельником | л. 8.17 | [стр. 50 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=50) |
-| VIOLENT-01 | Узел 9.2. Верх проёма с облицовкой откоса | л. 8.18 | [стр. 51 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=51) |
-| ГК «Фасадные решения» | Д–Д, вертикально-горизонтальная схема | л. 49 | [стр. 49 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=49) |
-| ГК «Фасадные решения» | Д–Д, облегчённая вертикальная схема | л. 62 | [стр. 65 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=65) |
-| ГК «Фасадные решения» | Д–Д, схема крепления в перекрытие | л. 74 | [стр. 77 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=77) |
-
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026. Если открылся титул, введите номер из колонки PDF.
 
 ## На что смотреть
 
@@ -32,6 +25,19 @@
 - [Облицованный откос со скрытым коробом](FR-KG-013.md)
 - [Оконный блок в слое утеплителя](FR-KG-014.md)
 
----
+> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
 
-Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+## Первоисточники
+
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+
+Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+
+| Система или источник | Что показано | Лист или стр. издания | PDF |
+| --- | --- | ---: | ---: |
+| VFH Ceramics | Блок в проёме, Light, стандартный короб, видимые кляммеры | стр. 266 | [стр. 267 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=267) |
+| VIOLENT-01 | Узел 9.1. Верх проёма с нащельником | л. 8.17 | [стр. 50 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=50) |
+| VIOLENT-01 | Узел 9.2. Верх проёма с облицовкой откоса | л. 8.18 | [стр. 51 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=51) |
+| ГК «Фасадные решения» | Д–Д, вертикально-горизонтальная схема | л. 49 | [стр. 49 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=49) |
+| ГК «Фасадные решения» | Д–Д, облегчённая вертикальная схема | л. 62 | [стр. 65 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=65) |
+| ГК «Фасадные решения» | Д–Д, схема крепления в перекрытие | л. 74 | [стр. 77 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=77) |

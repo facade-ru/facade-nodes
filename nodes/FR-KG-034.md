@@ -1,19 +1,16 @@
-# Перепад плоскостей в плане
+**[FACADE.RU](https://www.facade.ru/) · Инженерная библиотека вентилируемых фасадов**
 
-[FACADE.RU](https://www.facade.ru/) · [Керамогранит](../README.md) / Особые участки · `FR-KG-034`
+# FR-KG-034. Перепад плоскостей в плане
+
+[Керамогранит](../README.md) / Особые участки · [К первоисточникам ↓](#первоисточники)
+
+Разбор подготовлен **FACADE.RU** по технической документации производителей.
+
+Проектирование, комплектация и монтаж вентилируемых фасадов — [www.facade.ru](https://www.facade.ru/)
 
 ## Где посмотреть горизонтальное сечение ступенчатого фасада?
 
 Если соседние поля облицовки смещены друг относительно друга в плане, у VFH есть два горизонтальных разреза с видимыми кляммерами.
-
-## Оригиналы
-
-| Система или источник | Что показано | Лист или стр. издания | PDF |
-| --- | --- | ---: | ---: |
-| VFH Ceramics | Уступ в плане, вариант 1 | стр. 320 | [стр. 321 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=321) |
-| VFH Ceramics | Уступ в плане, вариант 2 | стр. 321 | [стр. 322 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=322) |
-
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026. Если открылся титул, введите номер из колонки PDF.
 
 ## На что смотреть
 
@@ -27,6 +24,15 @@
 - [Наружный угол с видимым креплением](FR-KG-002.md)
 - [Внутренний угол с видимым креплением](FR-KG-003.md)
 
----
+> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
 
-Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+## Первоисточники
+
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+
+Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+
+| Система или источник | Что показано | Лист или стр. издания | PDF |
+| --- | --- | ---: | ---: |
+| VFH Ceramics | Уступ в плане, вариант 1 | стр. 320 | [стр. 321 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=321) |
+| VFH Ceramics | Уступ в плане, вариант 2 | стр. 321 | [стр. 322 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=322) |

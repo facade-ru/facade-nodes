@@ -1,20 +1,16 @@
-# Окно при скрытом креплении в пропилы
+**[FACADE.RU](https://www.facade.ru/) · Инженерная библиотека вентилируемых фасадов**
 
-[FACADE.RU](https://www.facade.ru/) · [Керамогранит](../README.md) / Окна и витражи · `FR-KG-010`
+# FR-KG-010. Окно при скрытом креплении в пропилы
+
+[Керамогранит](../README.md) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+
+Разбор подготовлен **FACADE.RU** по технической документации производителей.
+
+Проектирование, комплектация и монтаж вентилируемых фасадов — [www.facade.ru](https://www.facade.ru/)
 
 ## Где найти три примыкания окна при креплении плит в пропилы?
 
 Для блока в проёме альбом VFH Ceramics даёт три отдельных вида. Их объединяет одинаковый принцип скрытого крепления плит на кляммерах и стандартное исполнение Light.
-
-## Оригиналы
-
-| Система или источник | Что показано | Лист или стр. издания | PDF |
-| --- | --- | ---: | ---: |
-| VFH Ceramics | Боковая грань проёма, стандартный короб, пропилы | стр. 257 | [стр. 258 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=258) |
-| VFH Ceramics | Верхняя грань проёма, стандартный короб, пропилы | стр. 269 | [стр. 270 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=270) |
-| VFH Ceramics | Под рамой, металлический отлив, пропилы | стр. 280 | [стр. 281 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=281) |
-
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026. Если открылся титул, введите номер из колонки PDF.
 
 ## На что смотреть
 
@@ -28,6 +24,16 @@
 - [Окно при креплении плит на аграфы](FR-KG-011.md)
 - [Окно при креплении на кляммер-шины](FR-KG-012.md)
 
----
+> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
 
-Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+## Первоисточники
+
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+
+Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+
+| Система или источник | Что показано | Лист или стр. издания | PDF |
+| --- | --- | ---: | ---: |
+| VFH Ceramics | Боковая грань проёма, стандартный короб, пропилы | стр. 257 | [стр. 258 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=258) |
+| VFH Ceramics | Верхняя грань проёма, стандартный короб, пропилы | стр. 269 | [стр. 270 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=270) |
+| VFH Ceramics | Под рамой, металлический отлив, пропилы | стр. 280 | [стр. 281 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=281) |

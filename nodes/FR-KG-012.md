@@ -1,20 +1,16 @@
-# Окно при креплении на кляммер-шины
+**[FACADE.RU](https://www.facade.ru/) · Инженерная библиотека вентилируемых фасадов**
 
-[FACADE.RU](https://www.facade.ru/) · [Керамогранит](../README.md) / Окна и витражи · `FR-KG-012`
+# FR-KG-012. Окно при креплении на кляммер-шины
+
+[Керамогранит](../README.md) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+
+Разбор подготовлен **FACADE.RU** по технической документации производителей.
+
+Проектирование, комплектация и монтаж вентилируемых фасадов — [www.facade.ru](https://www.facade.ru/)
 
 ## Как найти оконный узел для кляммер-шины?
 
 Вариант Light с кляммер-шиной можно проследить от боковой грани через верх проёма к отливу. Для каждой зоны есть самостоятельный разрез.
-
-## Оригиналы
-
-| Система или источник | Что показано | Лист или стр. издания | PDF |
-| --- | --- | ---: | ---: |
-| VFH Ceramics | Боковое примыкание, кляммер-шина | стр. 259 | [стр. 260 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=260) |
-| VFH Ceramics | Верхнее примыкание, кляммер-шина | стр. 271 | [стр. 272 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=272) |
-| VFH Ceramics | Нижнее примыкание, кляммер-шина | стр. 282 | [стр. 283 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=283) |
-
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026. Если открылся титул, введите номер из колонки PDF.
 
 ## На что смотреть
 
@@ -28,6 +24,16 @@
 - [Окно при скрытом креплении в пропилы](FR-KG-010.md)
 - [Окно при креплении плит на аграфы](FR-KG-011.md)
 
----
+> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
 
-Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+## Первоисточники
+
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+
+Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+
+| Система или источник | Что показано | Лист или стр. издания | PDF |
+| --- | --- | ---: | ---: |
+| VFH Ceramics | Боковое примыкание, кляммер-шина | стр. 259 | [стр. 260 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=260) |
+| VFH Ceramics | Верхнее примыкание, кляммер-шина | стр. 271 | [стр. 272 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=272) |
+| VFH Ceramics | Нижнее примыкание, кляммер-шина | стр. 282 | [стр. 283 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=283) |

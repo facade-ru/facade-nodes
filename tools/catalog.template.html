@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FACADE.RU · Узлы вентфасадов</title>
+<meta name="author" content="FACADE.RU">
+<meta name="description" content="Инженерная библиотека FACADE.RU. Сравнение узлов вентфасадов из керамогранита и ссылки на оригинальные листы АТР производителей.">
 <style>
 :root{--ink:#172e3b;--muted:#516875;--line:#d4dfe2;--paper:#f0f4f4;--teal:#086760;--hi:#dcf3ed;--nav:#102d39}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 "Segoe UI",Arial,sans-serif}
@@ -27,10 +29,22 @@ footer{margin:20px auto 36px;color:var(--muted);font-size:14px}.empty{padding:18
 @media(max-width:900px){.grid{grid-template-columns:260px 1fr}.filters{grid-template-columns:1fr 1fr 1fr auto}.stats{gap:12px}.stats b{font-size:20px}td,th{padding:9px 5px}}
 @media(max-width:760px){.grid{display:block}.mast{align-items:flex-start;flex-direction:column;padding:17px 0}.stats{font-size:12px;gap:15px}.stats b{display:inline;margin-right:5px;font-size:17px}.filters{grid-template-columns:1fr 1fr;gap:8px}.filters label:first-child{grid-column:span 2}.clear{grid-column:span 2;padding:1px 0;font-weight:500}.sidebar{position:static;margin-bottom:12px}#list{max-height:210px;min-height:0}.mobile{display:block}#detail{scroll-margin:10px}.brand{font-size:18px}.version{font-size:11px}.item{padding:10px 12px;font-size:14px}table,tbody{display:block}thead{display:none}tr{display:grid;grid-template-columns:1fr auto;gap:3px 6px;padding:9px 0 12px;border-top:1px solid var(--line);align-items:center}td,td:first-child{width:auto;border:none;padding:0}td:nth-child(2){grid-column:1/3;grid-row:2}td small{display:inline;margin-left:8px}.id{margin-bottom:1px}.stats{flex-wrap:wrap}.guide{margin-top:0}.tabs{align-items:stretch}.filters select{padding:8px;font-size:14px}}
 @media print{header{background:white;color:black}.grid{display:block}.sidebar,.filters,.mobile,details,.tabs,.stats,.version,.relatedTitle{display:none}.panel{border:0}.brand,.label,.stats b{color:black}td a{color:black}.wrap,#detail{padding:0}tr{break-inside:avoid}footer{margin-top:12px}}
+.signature{display:flex;align-items:center;gap:20px}.signature span{font-size:14px;color:#c3dce2;padding-left:18px;border-left:1px solid #ffffff47}
+.cardtop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.cardtop .light{font-size:13px;font-weight:600;white-space:nowrap}
+.byline{padding:12px 16px;border-left:3px solid #168373;background:#eef7f5;font-size:14px;color:#324e56;border-radius:0 6px 6px 0}
+.byline strong{color:var(--teal);font-weight:700;white-space:nowrap}
+.byline p+p{margin-top:3px}.byline a{font-weight:600;white-space:nowrap}
+#originals{scroll-margin:16px;border-top:1px solid var(--line);margin-top:24px}
+#originals .jump{margin-top:16px}#originals h3{outline-offset:3px}
+#originals .sub{margin:0 0 12px}.status{border:0;padding:0;margin-top:16px}
+.note strong{font-weight:600}
+@media(max-width:760px){.signature{display:block}.signature span{display:block;padding:0;border:0;margin-top:8px;font-size:13px;line-height:1.35}.top{align-items:flex-start}.version{white-space:nowrap}.byline{padding:11px 12px}.byline p+p{margin-top:7px}.cardtop{gap:4px 12px}}
+@media print{.signature span{color:#172e3b}.light{display:none}.byline,.note,tr{break-inside:avoid}h2,h3,.jump{break-after:avoid}.panel{overflow:visible}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="top"><a class="brand" href="https://www.facade.ru/" target="_blank" rel="noopener"><i></i> FACADE.RU</a><span id="version" class="version"></span></div>
+<header><div class="wrap"><div class="top"><div class="signature"><a class="brand" href="https://www.facade.ru/" target="_blank" rel="noopener"><i></i> FACADE.RU</a><span id="library"></span></div><span id="version" class="version"></span></div>
 <div class="mast"><div><div class="label">Керамогранит / Альбомы технических решений</div><h1>Узлы вентфасадов</h1></div><div class="stats" id="stats"></div></div></div></header>
 <main class="wrap">
 <div class="filters" id="searchbar">
@@ -60,6 +74,8 @@ const numPages=uniq(cards.flatMap(c=>c.refs.map(r=>r.url))).length;
 const normalize=s=>s.toLowerCase().replace(/ё/g,'е').replace(/(\d)\s*[хx×]\s*(?=\d)/g,'$1x').replace(/[^a-zа-я0-9]+/g,' ').trim();
 const byid=new Map(cards.map(c=>[c.id,c]));
 const checked=db.checked.split('-').reverse().join('.');
+$('library').textContent=db.library;
+const serviceLink=ext(db.site,new URL(db.site).hostname);
 $('version').textContent='v'+db.version+'  ·  '+checked;
 $('stats').innerHTML='<div><b>'+cards.length+'</b> '+plural(cards.length,'карточка','карточки','карточек')+'</div><div><b>'+numPages+'</b> '+plural(numPages,'страница','страницы','страниц')+' PDF</div><div><b>'+Object.keys(docs).length+'</b> '+plural(Object.keys(docs).length,'альбом','альбома','альбомов')+'</div>';
 for(const v of uniq(cards.map(c=>c.category))) $('cat').add(new Option(v,v));
@@ -92,13 +108,18 @@ function paint(){
  if(delta<0||delta+current.offsetHeight>list.clientHeight)list.scrollTop+=delta-list.clientHeight/3;
  const c=byid.get(selected), rr=refs(c);
  const rowsHtml=rr.map(r=>'<tr><td>'+esc(docs[r.source].label)+'<small>'+(r.source==='u'?'Стр. ':'Лист ')+esc(r.sheet)+'</small></td><td>'+esc(r.note)+'</td><td>'+ext(r.url,'PDF '+r.pdf)+'</td></tr>').join('');
- el.innerHTML='<div class="meta">'+esc(c.id)+'<span>'+esc(c.category)+'</span></div><h2>'+esc(c.title)+'</h2><h3>'+esc(c.question)+'</h3><p>'+esc(c.answer)+'</p>'+
- '<div class="jump"><h3>Оригиналы чертежей</h3>'+(rr.length!==c.refs.length?'<button class="light" data-all>Все альбомы ('+c.refs.length+')</button>':'<button class="light" data-reg>Об изданиях ↓</button>')+'</div>'+
- (rr.length!==c.refs.length?'<p class="sub">Фильтр по альбому применён к ссылкам. Пояснения охватывают все варианты карточки.</p>':'')+'<table><thead><tr><th>Источник</th><th>Что показано</th><th>Открыть</th></tr></thead><tbody>'+rowsHtml+'</tbody></table>'+
- '<p class="sub guide">Если открылся титульный лист, введите в просмотрщике номер после PDF. Номера на самих листах могут отличаться.</p>'+
- '<h3>На что смотреть</h3><p>'+esc(c.read)+'</p><div class="note">'+esc(c.caution)+'</div>'+
+ el.innerHTML='<div class="cardtop"><div class="meta">'+esc(c.id)+'<span>'+esc(c.category)+'</span></div><button class="light" data-jump aria-controls="originals">К первоисточникам ↓</button></div><h2>'+esc(c.title)+'</h2>'+
+ '<div class="byline"><p>Разбор подготовлен <strong>'+esc(c.prepared_by)+'</strong> по технической документации производителей.</p>'+
+ '<p>'+esc(db.services)+' — '+serviceLink+'</p></div>'+
+ '<h3>'+esc(c.question)+'</h3><p>'+esc(c.answer)+'</p>'+
+ '<h3>На что смотреть</h3><p>'+esc(c.read)+'</p><div class="note"><strong>Ограничение. </strong>'+esc(c.caution)+'</div>'+
  '<h3 class="relatedTitle">Близкие задачи</h3><div class="tabs">'+c.related.map(k=>'<button data-related="'+esc(k)+'">'+esc(byid.get(k).title)+'</button>').join('')+'</div>'+
- '<p class="sub status">Справочная карточка FACADE.RU · '+checked+'. Применимость для объекта не проверялась.</p><button class="mobile clear" data-top>К поиску ↑</button>';
+ '<p class="sub status">Сверка листов · '+checked+'. Применимость для конкретного объекта не проверялась.</p>'+
+ '<section id="originals" aria-labelledby="sources-title"><div class="jump"><h3 id="sources-title" tabindex="-1">Первоисточники</h3>'+(rr.length!==c.refs.length?'<button class="light" data-all>Все альбомы ('+c.refs.length+')</button>':'<button class="light" data-reg>Об изданиях ↓</button>')+'</div>'+
+ (rr.length!==c.refs.length?'<p class="sub">Фильтр по альбому применён к ссылкам. Пояснения охватывают все варианты карточки.</p>':'')+
+ '<p class="sub">Ссылки открывают оригинальные альбомы. Если виден титульный лист, введите в просмотрщике номер после PDF.</p>'+
+ '<table><thead><tr><th>Источник</th><th>Что показано</th><th>Открыть</th></tr></thead><tbody>'+rowsHtml+'</tbody></table></section>'+
+ '<button class="mobile clear" data-top>К поиску ↑</button>';
 }
 function clearFilters(){for(const k of ['search','source','cat'])$(k).value=''}
 function changeCard(k, reset=false){
@@ -119,6 +140,7 @@ document.addEventListener('click',ev=>{
  if(b.dataset.related)changeCard(b.dataset.related,true);
  if(b.id==='reset'||b.hasAttribute('data-clear')){clearFilters();fromFilter();$('search').focus()}
  if(b.hasAttribute('data-all')){clearFilters();paint()}
+ if(b.hasAttribute('data-jump')){$('originals').scrollIntoView({block:'start'});$('sources-title').focus({preventScroll:true})}
  if(b.hasAttribute('data-reg')){$('registry').open=true;$('registry').scrollIntoView()}
  if(b.hasAttribute('data-top'))$('searchbar').scrollIntoView();
 });

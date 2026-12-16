@@ -1,20 +1,16 @@
-# Фиксированное и подвижное крепление
+**[FACADE.RU](https://www.facade.ru/) · Инженерная библиотека вентилируемых фасадов**
 
-[FACADE.RU](https://www.facade.ru/) · [Керамогранит](../README.md) / Каркас · `FR-KG-024`
+# FR-KG-024. Фиксированное и подвижное крепление
+
+[Керамогранит](../README.md) / Каркас · [К первоисточникам ↓](#первоисточники)
+
+Разбор подготовлен **FACADE.RU** по технической документации производителей.
+
+Проектирование, комплектация и монтаж вентилируемых фасадов — [www.facade.ru](https://www.facade.ru/)
 
 ## Где сравнить два способа соединения направляющей с кронштейном?
 
 У VIOLENT-01 на листах 4.1 и 4.2 по два вида для каждой марки кронштейна. На следующем листе сверху показана опорная деталь VIO.131, а внизу — отдельный узел установки кляммера.
-
-## Оригиналы
-
-| Система или источник | Что показано | Лист или стр. издания | PDF |
-| --- | --- | ---: | ---: |
-| VIOLENT-01 | Лист для VIO.111, фиксированное и подвижное соединения | л. 4.1 | [стр. 14 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=14) |
-| VIOLENT-01 | Лист для VIO.121, два исполнения | л. 4.2 | [стр. 15 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=15) |
-| VIOLENT-01 | Вверху опорный VIO.131, ниже установка рядового кляммера | л. 4.3 | [стр. 16 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=16) |
-
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026. Если открылся титул, введите номер из колонки PDF.
 
 ## На что смотреть
 
@@ -28,6 +24,16 @@
 - [Опорный кронштейн MFT-MF HS](FR-KG-022.md)
 - [Стык вертикальных направляющих](FR-KG-023.md)
 
----
+> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
 
-Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+## Первоисточники
+
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+
+Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+
+| Система или источник | Что показано | Лист или стр. издания | PDF |
+| --- | --- | ---: | ---: |
+| VIOLENT-01 | Лист для VIO.111, фиксированное и подвижное соединения | л. 4.1 | [стр. 14 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=14) |
+| VIOLENT-01 | Лист для VIO.121, два исполнения | л. 4.2 | [стр. 15 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=15) |
+| VIOLENT-01 | Вверху опорный VIO.131, ниже установка рядового кляммера | л. 4.3 | [стр. 16 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=16) |

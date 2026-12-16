@@ -23,6 +23,8 @@ def require(condition, message):
 
 def validate(db):
     datetime.date.fromisoformat(db["checked"])
+    for field in ("brand", "library", "services"):
+        require(db[field].strip() and "\n" not in db[field], field)
     ids = {c["id"] for c in db["cards"]}
     require(len(ids) == len(db["cards"]) > 0, "Empty or duplicate ids")
     for key, s in db["sources"].items():
@@ -35,7 +37,7 @@ def validate(db):
     for c in db["cards"]:
         key = c["id"]
         require(re.fullmatch(r"FR-[A-Z0-9]+-[0-9]{3,}", key), key)
-        for field in ("category", "title", "question", "answer", "read", "caution"):
+        for field in ("prepared_by", "category", "title", "question", "answer", "read", "caution"):
             require(c[field].strip() and "\n" not in c[field], key + " " + field)
         require(set(c["related"]) <= ids - {key}, key + " related")
         refs = c["refs"]
@@ -52,7 +54,7 @@ def validate(db):
 def check_sources(db):
     # A PDF fragment is resolved by the viewer locally. Fetch each file only once.
     for s in db["sources"].values():
-        req = urllib.request.Request(s["url"], headers={"User-Agent": "FacadeNodes/0.1 (PDF link check)"})
+        req = urllib.request.Request(s["url"], headers={"User-Agent": f'FacadeNodes/{db["version"]} (PDF link check)'})
         h = hashlib.sha256()
         with urllib.request.urlopen(req, timeout=40) as response:
             require(response.status == 200 and response.geturl().startswith("https://"), s["url"])
@@ -70,9 +72,12 @@ def render(db, n):
     cards = {c["id"]: c for c in db["cards"]}
     dt = datetime.date.fromisoformat(db["checked"]).strftime("%d.%m.%Y")
     home = f'[{db["brand"]}]({db["site"]})'
+    services = f'{db["services"]} — [{urlparse(db["site"]).hostname}]({db["site"]})'
     out = {}
-    index = ["# Узлы вентфасадов из керамогранита", "",
-             f'{home} · Справочная библиотека · v{db["version"]} · Сверка {dt}', "",
+    index = [f'# {db["brand"]} · {db["library"]}', "",
+             f'**Узлы вентфасадов из керамогранита** · v{db["version"]} · Сверка {dt}', "",
+             f'Разборы {home} основаны на технической документации производителей. '
+             "В конце каждой карточки приведены ссылки на оригинальные листы.", "", services, "",
              f'**Карточки — {len(cards)} · Страницы PDF — {n} · Альбомы технических решений — {len(src)}**', "",
              "Найдите участок фасада, выберите исполнение и откройте нужную страницу у издателя. "
              "Код FR-KG обозначает тему в библиотеке FACADE.RU. У каждого чертежа сохранён свой номер.", "",
@@ -112,20 +117,24 @@ def render(db, n):
                  "Оригинальные тексты и графика остаются у их правообладателей. Этот репозиторий не предоставляет лицензий на материалы по внешним ссылкам."]
     out["SOURCES.md"] = registry
     for k, c in cards.items():
-        lines = [f'# {c["title"]}', "",
-                 f'{home} · [Керамогранит](../README.md) / {c["category"]} · `{k}`', "",
+        lines = [f'**{home} · {db["library"]}**', "",
+                 f'# {k}. {c["title"]}', "",
+                 f'[Керамогранит](../README.md) / {c["category"]} · [К первоисточникам ↓](#первоисточники)', "",
+                 f'Разбор подготовлен **{c["prepared_by"]}** по технической документации производителей.', "",
+                 services, "",
                  "## " + c["question"], "", c["answer"], "",
-                 "## Оригиналы", "",
+                 "## На что смотреть", "", c["read"], "", "**Ограничение.** " + c["caution"], "",
+                 "## Близкие задачи", ""]
+        lines += [f'- [{cards[r]["title"]}]({r}.md)' for r in c["related"]]
+        lines += ["", "> " + db["purpose"], "",
+                 "## Первоисточники", "",
+                 "[Издания и контрольные суммы](../SOURCES.md) · Сверка " + dt + ".", "",
+                 "Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.", "",
                  "| Система или источник | Что показано | Лист или стр. издания | PDF |", "| --- | --- | ---: | ---: |"]
         for r in c["refs"]:
             s = src[r["source"]]
             sheet = ("стр. " if r["source"] == "u" else "л. ") + r["sheet"]
             lines += [f'| {s["label"]} | {r["note"]} | {sheet} | [стр. {r["pdf"]} ↗]({r["url"]}) |']
-        lines += ["", "[Издания и контрольные суммы](../SOURCES.md) · Сверка " + dt + ". Если открылся титул, введите номер из колонки PDF.", "",
-                  "## На что смотреть", "", c["read"], "", "**Ограничение.** " + c["caution"], "",
-                  "## Близкие задачи", ""]
-        lines += [f'- [{cards[r]["title"]}]({r}.md)' for r in c["related"]]
-        lines += ["", "---", "", db["purpose"]]
         out["nodes/" + k + ".md"] = lines
     results = {p:"\n".join(lines).strip()+"\n" for p,lines in out.items()}
     templ = (TOOLS / "catalog.template.html").read_text(encoding="utf-8")
@@ -155,7 +164,10 @@ def main():
     for name, content in files.items():
         if name.endswith(".md"):
             for link in re.findall(r'\]\(([^)]+)\)', content):
-                if not link.startswith("https://"):
+                if link.startswith("#"):
+                    headings = re.findall(r"^#+ (.+)$", content, re.MULTILINE)
+                    require(link[1:] in {h.lower().replace(" ", "-") for h in headings}, "Missing heading " + link)
+                elif not link.startswith("https://"):
                     require((ROOT / name).parent.joinpath(link).is_file(), "Missing link " + link)
     require(not [p for p in (ROOT/"nodes").glob("*.md") if "nodes/"+p.name not in files], "Orphan Markdown file")
     print("OK:", len(db["cards"]), "cards,", pages, "unique PDF pages,", len(db["sources"]), "sources")

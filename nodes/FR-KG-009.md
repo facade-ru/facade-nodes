@@ -1,20 +1,16 @@
-# Вертикальный деформационный шов
+**[FACADE.RU](https://www.facade.ru/) · Инженерная библиотека вентилируемых фасадов**
 
-[FACADE.RU](https://www.facade.ru/) · [Керамогранит](../README.md) / Углы и швы · `FR-KG-009`
+# FR-KG-009. Вертикальный деформационный шов
+
+[Керамогранит](../README.md) / Углы и швы · [К первоисточникам ↓](#первоисточники)
+
+Разбор подготовлен **FACADE.RU** по технической документации производителей.
+
+Проектирование, комплектация и монтаж вентилируемых фасадов — [www.facade.ru](https://www.facade.ru/)
 
 ## Чем этот вид отличается от стыка двух направляющих?
 
 На плане показаны два участка стены и разрыв между ними. У стыка направляющих смотрят окончания профилей по высоте. Для этих задач в альбомах предусмотрены разные виды.
-
-## Оригиналы
-
-| Система или источник | Что показано | Лист или стр. издания | PDF |
-| --- | --- | ---: | ---: |
-| VFH Ceramics | Вертикальная схема Light, основной вид | стр. 312 | [стр. 313 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=313) |
-| VFH Ceramics | Горизонтальная схема Light, видимые кляммеры | стр. 313 | [стр. 314 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=314) |
-| ГК «Фасадные решения» | Вид сверху, лист 55, первое вхождение | л. 55 | [стр. 56 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=56) |
-
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026. Если открылся титул, введите номер из колонки PDF.
 
 ## На что смотреть
 
@@ -28,6 +24,16 @@
 - [Рядовой участок с видимыми кляммерами](FR-KG-001.md)
 - [Перепад плоскостей в плане](FR-KG-034.md)
 
----
+> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
 
-Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+## Первоисточники
+
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+
+Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+
+| Система или источник | Что показано | Лист или стр. издания | PDF |
+| --- | --- | ---: | ---: |
+| VFH Ceramics | Вертикальная схема Light, основной вид | стр. 312 | [стр. 313 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=313) |
+| VFH Ceramics | Горизонтальная схема Light, видимые кляммеры | стр. 313 | [стр. 314 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=314) |
+| ГК «Фасадные решения» | Вид сверху, лист 55, первое вхождение | л. 55 | [стр. 56 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=56) |
