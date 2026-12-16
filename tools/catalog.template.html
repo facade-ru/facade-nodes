@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FACADE.RU · Узлы вентфасадов</title>
+<style>
+:root{--ink:#172e3b;--muted:#516875;--line:#d4dfe2;--paper:#f0f4f4;--teal:#086760;--hi:#dcf3ed;--nav:#102d39}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 "Segoe UI",Arial,sans-serif}
+a{color:var(--teal);text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:none;text-align:left;border:0}button:hover,a:hover{text-decoration:underline}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e29b30;outline-offset:2px}
+header{background:var(--nav);color:white}.wrap{max-width:1380px;margin:auto;padding:0 clamp(16px,3vw,48px)}
+.top,.brand,.stats,.row,.jump,.head,.tabs{display:flex;align-items:center;gap:12px}.top{justify-content:space-between;padding:18px 0;border-bottom:1px solid #ffffff30}.brand{color:white;text-decoration:none;font:bold 22px/1 Arial;letter-spacing:-.7px}.brand i{width:26px;height:26px;display:inline-block;background:linear-gradient(90deg,#7ce3c6 0 25%,transparent 25% 35%,#7ce3c6 35% 60%,transparent 60% 70%,#7ce3c6 70%);transform:skewY(-16deg)}
+.version{font-size:13px;color:#c5d8dc}.mast{display:flex;justify-content:space-between;align-items:flex-end;gap:15px;padding:24px 0 29px}.label,.meta,.id,.count{font:600 12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.065em}.label{color:#82dfc4}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,42px);line-height:1.13;font-weight:600;letter-spacing:-.04em;margin-top:5px}
+.stats{gap:26px;color:#c2d7dc;font-size:13px}.stats b{display:block;color:white;font-size:26px;line-height:1.25;font-weight:600;font-variant-numeric:tabular-nums}
+.filters{display:grid;grid-template-columns:1.5fr 1fr 1fr auto;align-items:end;gap:12px;margin:18px 0}.filters label{font-size:13px;font-weight:600;min-width:0}.filters input,.filters select{margin-top:5px;font-weight:400;font-size:15px;display:block;width:100%;border:1px solid #b9c9cf;background:white;padding:10px 12px;border-radius:6px;height:45px}
+.clear{color:var(--teal);font-weight:600;font-size:14px;padding:11px 6px}
+.grid{display:grid;grid-template-columns:minmax(290px,32%) 1fr;gap:18px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}.sidebar{position:sticky;top:12px}
+.head{padding:14px 18px;justify-content:space-between;border-bottom:1px solid var(--line);background:#f9fbfb}.count{color:var(--muted)}
+#list{max-height:calc(100vh - 350px);min-height:295px;overflow-y:auto;scrollbar-width:thin}
+.item{width:100%;padding:12px 16px 14px;border-bottom:1px solid #e4ebec;display:block;border-left:4px solid transparent;font-size:15px;line-height:1.35;font-weight:600}.item:hover,.tabs button:hover{background:#edf6f3;text-decoration:none}.item:last-child{border-bottom:0}.item[aria-current=true]{border-left-color:var(--teal);background:var(--hi);color:#07574f}
+.id{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}.meta{color:var(--teal);display:flex;flex-wrap:wrap;gap:5px 12px}.meta span{color:var(--muted)}
+#detail{padding:clamp(18px,2.4vw,36px)}h2{font-size:clamp(24px,2.2vw,33px);letter-spacing:-.025em;line-height:1.17;margin:8px 0 18px;font-weight:650}h3{font-size:17px;font-weight:650;line-height:1.35;margin:19px 0 6px}p{line-height:1.55}.jump{justify-content:space-between;margin:23px 0 9px;flex-wrap:wrap}.jump h3{margin:0}.sub{color:var(--muted);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th{font-size:12px;font-weight:600;color:var(--muted);background:#f1f5f6}td,th{padding:11px 10px;border-bottom:1px solid var(--line)}td:first-child{width:24%;font-weight:600}td:last-child{white-space:nowrap}td small{display:block;font-weight:400;color:var(--muted);font-size:12px}td a,.link{font-weight:600;color:var(--teal)}td a{display:inline-block;padding:5px 9px;border-radius:5px;background:#e6f5f1;text-decoration:none}.guide{margin-top:10px}.note{border-left:3px solid #d88a37;padding:13px 15px;background:#fdf6e9;margin-top:16px;font-size:15px}.tabs{gap:7px;flex-wrap:wrap}.tabs button{border:1px solid var(--line);font-size:14px;padding:7px 10px;border-radius:5px;color:var(--teal)}
+details{margin:18px 0;padding:16px 20px}summary{cursor:pointer;font-weight:600}details section{border-top:1px solid var(--line);margin:16px 0 0;padding:14px 0 0}details p{font-size:14px;max-width:92ch;margin-top:5px}code{overflow-wrap:anywhere;font-size:12px;color:var(--muted)}
+footer{margin:20px auto 36px;color:var(--muted);font-size:14px}.empty{padding:18px;color:var(--muted)}.mobile{display:none}.light{background:transparent;color:var(--teal);font-size:14px;padding:0}.status{border-top:1px solid var(--line);margin-top:20px;padding-top:14px}
+@media(max-width:900px){.grid{grid-template-columns:260px 1fr}.filters{grid-template-columns:1fr 1fr 1fr auto}.stats{gap:12px}.stats b{font-size:20px}td,th{padding:9px 5px}}
+@media(max-width:760px){.grid{display:block}.mast{align-items:flex-start;flex-direction:column;padding:17px 0}.stats{font-size:12px;gap:15px}.stats b{display:inline;margin-right:5px;font-size:17px}.filters{grid-template-columns:1fr 1fr;gap:8px}.filters label:first-child{grid-column:span 2}.clear{grid-column:span 2;padding:1px 0;font-weight:500}.sidebar{position:static;margin-bottom:12px}#list{max-height:210px;min-height:0}.mobile{display:block}#detail{scroll-margin:10px}.brand{font-size:18px}.version{font-size:11px}.item{padding:10px 12px;font-size:14px}table,tbody{display:block}thead{display:none}tr{display:grid;grid-template-columns:1fr auto;gap:3px 6px;padding:9px 0 12px;border-top:1px solid var(--line);align-items:center}td,td:first-child{width:auto;border:none;padding:0}td:nth-child(2){grid-column:1/3;grid-row:2}td small{display:inline;margin-left:8px}.id{margin-bottom:1px}.stats{flex-wrap:wrap}.guide{margin-top:0}.tabs{align-items:stretch}.filters select{padding:8px;font-size:14px}}
+@media print{header{background:white;color:black}.grid{display:block}.sidebar,.filters,.mobile,details,.tabs,.stats,.version,.relatedTitle{display:none}.panel{border:0}.brand,.label,.stats b{color:black}td a{color:black}.wrap,#detail{padding:0}tr{break-inside:avoid}footer{margin-top:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="top"><a class="brand" href="https://www.facade.ru/" target="_blank" rel="noopener"><i></i> FACADE.RU</a><span id="version" class="version"></span></div>
+<div class="mast"><div><div class="label">Керамогранит / Альбомы технических решений</div><h1>Узлы вентфасадов</h1></div><div class="stats" id="stats"></div></div></div></header>
+<main class="wrap">
+<div class="filters" id="searchbar">
+<label>Поиск по библиотеке<input id="search" type="search" placeholder="Например, откос, аграфы, КР1" autocomplete="off"></label>
+<label>Участок фасада<select id="cat"><option value="">Все разделы</option></select></label>
+<label>Альбом<select id="source"><option value="">Все альбомы</option></select></label>
+<button class="clear" id="reset">Сбросить</button></div>
+<div class="grid">
+<aside class="panel sidebar"><div class="head"><strong>Указатель</strong><span class="count" id="count" aria-live="polite"></span></div><nav id="list" aria-label="Список узлов"></nav></aside>
+<article class="panel" id="detail" tabindex="-1"></article>
+</div>
+<details class="panel" id="registry"><summary>Источники и редакции альбомов</summary><div id="docs"></div></details>
+<footer id="footer"></footer></main>
+<script type="application/json" id="dataset">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const db=JSON.parse($('dataset').textContent), cards=db.cards, docs=db.sources;
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ext=(url,l)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(l)+' ↗</a>';
+const uniq=a=>Array.from(new Set(a));
+function plural(n,one,few,many){
+ const v=n%100,k=n%10;
+ return (v>=11&&v<=14)?many:k===1?one:k>=2&&k<=4?few:many;
+}
+const numPages=uniq(cards.flatMap(c=>c.refs.map(r=>r.url))).length;
+const normalize=s=>s.toLowerCase().replace(/ё/g,'е').replace(/(\d)\s*[хx×]\s*(?=\d)/g,'$1x').replace(/[^a-zа-я0-9]+/g,' ').trim();
+const byid=new Map(cards.map(c=>[c.id,c]));
+const checked=db.checked.split('-').reverse().join('.');
+$('version').textContent='v'+db.version+'  ·  '+checked;
+$('stats').innerHTML='<div><b>'+cards.length+'</b> '+plural(cards.length,'карточка','карточки','карточек')+'</div><div><b>'+numPages+'</b> '+plural(numPages,'страница','страницы','страниц')+' PDF</div><div><b>'+Object.keys(docs).length+'</b> '+plural(Object.keys(docs).length,'альбом','альбома','альбомов')+'</div>';
+for(const v of uniq(cards.map(c=>c.category))) $('cat').add(new Option(v,v));
+for(const [k,s] of Object.entries(docs)){
+ $('source').add(new Option(s.label,k));
+ $('docs').insertAdjacentHTML('beforeend','<section><b>'+ext(s.url,s.label)+'</b><p>'+esc(s.title)+'. '+esc(s.publisher)+'.</p><p>'+esc(s.edition)+' · '+s.pages+' стр. '+(s.page?ext(s.page,'Документы'):'')+'</p><p>'+esc(s.note)+'</p><code>SHA-256 '+esc(s.sha256)+'</code></section>');
+}
+$('footer').textContent='FACADE.RU · '+db.purpose+' Все чертежи размещены на внешних ресурсах. Параметры для конкретного здания определяет проектировщик.';
+let selected=byid.has(location.hash.slice(1))?location.hash.slice(1):'FR-KG-005';
+function refs(c){return c.refs.filter(r=>!$('source').value||r.source===$('source').value)}
+function matches(c,words){
+ const rr=refs(c);
+ if(!rr.length||($('cat').value&&c.category!==$('cat').value))return false;
+ const s=normalize([c.id,c.title,c.question,c.answer,c.read,c.caution,...rr.map(r=>[r.note,docs[r.source].label,docs[r.source].publisher,'лист '+r.sheet,'PDF '+r.pdf].join(' '))].join(' '));
+ return words.every(w=>s.includes(w));
+}
+function paint(){
+ const words=normalize($('search').value).split(' ').filter(Boolean);
+ const rows=cards.filter(c=>matches(c,words));
+ if(!rows.some(c=>c.id===selected))selected=rows.length?rows[0].id:'';
+ $('count').textContent=rows.length+' из '+cards.length;
+ const list=$('list'),el=$('detail');
+ list.innerHTML=rows.map(c=>'<button class="item" data-id="'+esc(c.id)+'" aria-current="'+(c.id===selected)+'"><span class="id">'+esc(c.id)+'</span>'+esc(c.title)+'</button>').join('');
+ if(!selected){
+  list.innerHTML='<div class="empty">Ничего не найдено</div>';
+  el.innerHTML='<h2>Нет совпадений</h2><p>Попробуйте сократить запрос или убрать фильтр по альбому.</p><button class="clear" data-clear>Показать весь указатель</button>';return;
+ }
+ const current=list.querySelector('[aria-current=true]');
+ const delta=current.getBoundingClientRect().top-list.getBoundingClientRect().top;
+ if(delta<0||delta+current.offsetHeight>list.clientHeight)list.scrollTop+=delta-list.clientHeight/3;
+ const c=byid.get(selected), rr=refs(c);
+ const rowsHtml=rr.map(r=>'<tr><td>'+esc(docs[r.source].label)+'<small>'+(r.source==='u'?'Стр. ':'Лист ')+esc(r.sheet)+'</small></td><td>'+esc(r.note)+'</td><td>'+ext(r.url,'PDF '+r.pdf)+'</td></tr>').join('');
+ el.innerHTML='<div class="meta">'+esc(c.id)+'<span>'+esc(c.category)+'</span></div><h2>'+esc(c.title)+'</h2><h3>'+esc(c.question)+'</h3><p>'+esc(c.answer)+'</p>'+
+ '<div class="jump"><h3>Оригиналы чертежей</h3>'+(rr.length!==c.refs.length?'<button class="light" data-all>Все альбомы ('+c.refs.length+')</button>':'<button class="light" data-reg>Об изданиях ↓</button>')+'</div>'+
+ (rr.length!==c.refs.length?'<p class="sub">Фильтр по альбому применён к ссылкам. Пояснения охватывают все варианты карточки.</p>':'')+'<table><thead><tr><th>Источник</th><th>Что показано</th><th>Открыть</th></tr></thead><tbody>'+rowsHtml+'</tbody></table>'+
+ '<p class="sub guide">Если открылся титульный лист, введите в просмотрщике номер после PDF. Номера на самих листах могут отличаться.</p>'+
+ '<h3>На что смотреть</h3><p>'+esc(c.read)+'</p><div class="note">'+esc(c.caution)+'</div>'+
+ '<h3 class="relatedTitle">Близкие задачи</h3><div class="tabs">'+c.related.map(k=>'<button data-related="'+esc(k)+'">'+esc(byid.get(k).title)+'</button>').join('')+'</div>'+
+ '<p class="sub status">Справочная карточка FACADE.RU · '+checked+'. Применимость для объекта не проверялась.</p><button class="mobile clear" data-top>К поиску ↑</button>';
+}
+function clearFilters(){for(const k of ['search','source','cat'])$(k).value=''}
+function changeCard(k, reset=false){
+ if(reset)clearFilters(); selected=k;paint();
+ if(location.hash!=='#'+k)location.hash=k;
+ if(matchMedia('(max-width:760px)').matches||$('detail').getBoundingClientRect().top<0)$('detail').scrollIntoView({block:'start'});
+ $('detail').focus({preventScroll:true});
+}
+function fromFilter(){
+ paint();
+ try{history.replaceState(null,'',location.href.split('#')[0]+(selected?'#'+selected:''))}catch(e){}
+}
+$('search').addEventListener('input',fromFilter);
+for(const k of ['cat','source'])$(k).addEventListener('change',fromFilter);
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button');if(!b)return;
+ if(b.dataset.id)changeCard(b.dataset.id);
+ if(b.dataset.related)changeCard(b.dataset.related,true);
+ if(b.id==='reset'||b.hasAttribute('data-clear')){clearFilters();fromFilter();$('search').focus()}
+ if(b.hasAttribute('data-all')){clearFilters();paint()}
+ if(b.hasAttribute('data-reg')){$('registry').open=true;$('registry').scrollIntoView()}
+ if(b.hasAttribute('data-top'))$('searchbar').scrollIntoView();
+});
+window.addEventListener('hashchange',()=>{let k=location.hash.slice(1)||'FR-KG-005';if(byid.has(k)&&k!==selected){clearFilters();selected=k;paint()}});
+paint();
+</script>
+</body></html>
