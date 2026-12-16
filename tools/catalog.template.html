@@ -32,6 +32,7 @@ footer{margin:20px auto 36px;color:var(--muted);font-size:14px}.empty{padding:18
 .signature{display:flex;align-items:center;gap:20px}.signature span{font-size:14px;color:#c3dce2;padding-left:18px;border-left:1px solid #ffffff47}
 .cardtop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .cardtop .light{font-size:13px;font-weight:600;white-space:nowrap}
+.summary{margin:-8px 0 16px;color:#425e67;max-width:76ch}
 .byline{padding:12px 16px;border-left:3px solid #168373;background:#eef7f5;font-size:14px;color:#324e56;border-radius:0 6px 6px 0}
 .byline strong{color:var(--teal);font-weight:700;white-space:nowrap}
 .byline p+p{margin-top:3px}.byline a{font-weight:600;white-space:nowrap}
@@ -89,7 +90,7 @@ function refs(c){return c.refs.filter(r=>!$('source').value||r.source===$('sourc
 function matches(c,words){
  const rr=refs(c);
  if(!rr.length||($('cat').value&&c.category!==$('cat').value))return false;
- const s=normalize([c.id,c.title,c.question,c.answer,c.read,c.caution,...rr.map(r=>[r.note,docs[r.source].label,docs[r.source].publisher,'лист '+r.sheet,'PDF '+r.pdf].join(' '))].join(' '));
+ const s=normalize([c.id,c.title,c.summary,c.question,c.answer,c.read,c.caution,...rr.map(r=>[r.note,docs[r.source].label,docs[r.source].publisher,'лист '+r.sheet,'PDF '+r.pdf].join(' '))].join(' '));
  return words.every(w=>s.includes(w));
 }
 function paint(){
@@ -109,6 +110,7 @@ function paint(){
  const c=byid.get(selected), rr=refs(c);
  const rowsHtml=rr.map(r=>'<tr><td>'+esc(docs[r.source].label)+'<small>'+(r.source==='u'?'Стр. ':'Лист ')+esc(r.sheet)+'</small></td><td>'+esc(r.note)+'</td><td>'+ext(r.url,'PDF '+r.pdf)+'</td></tr>').join('');
  el.innerHTML='<div class="cardtop"><div class="meta">'+esc(c.id)+'<span>'+esc(c.category)+'</span></div><button class="light" data-jump aria-controls="originals">К первоисточникам ↓</button></div><h2>'+esc(c.title)+'</h2>'+
+ '<p class="summary">'+esc(c.summary)+'</p>'+
  '<div class="byline"><p>Разбор подготовлен <strong>'+esc(c.prepared_by)+'</strong> по технической документации производителей.</p>'+
  '<p>'+esc(db.services)+' — '+serviceLink+'</p></div>'+
  '<h3>'+esc(c.question)+'</h3><p>'+esc(c.answer)+'</p>'+
