@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FACADE.RU · Узлы вентфасадов</title>
 <meta name="author" content="FACADE.RU">
-<meta name="description" content="Инженерная библиотека FACADE.RU. Сравнение узлов вентфасадов из керамогранита и ссылки на оригинальные листы АТР производителей.">
+<meta name="description" content="Инженерная библиотека FACADE.RU. Сравнение узлов вентфасадов, интерактивные 3D-модели и листы АТР производителей.">
 <style>
 :root{--ink:#172e3b;--muted:#516875;--line:#d4dfe2;--paper:#f0f4f4;--teal:#086760;--hi:#dcf3ed;--nav:#102d39}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 "Segoe UI",Arial,sans-serif}
@@ -42,11 +42,14 @@ footer{margin:20px auto 36px;color:var(--muted);font-size:14px}.empty{padding:18
 .note strong{font-weight:600}
 @media(max-width:760px){.signature{display:block}.signature span{display:block;padding:0;border:0;margin-top:8px;font-size:13px;line-height:1.35}.top{align-items:flex-start}.version{white-space:nowrap}.byline{padding:11px 12px}.byline p+p{margin-top:7px}.cardtop{gap:4px 12px}}
 @media print{.signature span{color:#172e3b}.light{display:none}.byline,.note,tr{break-inside:avoid}h2,h3,.jump{break-after:avoid}.panel{overflow:visible}}
+.atlas{margin:16px 0;padding:14px 16px;background:#edf7f4;border-left:3px solid var(--teal);border-radius:4px;font-size:15px}
+.atlas p{font-size:14px;margin-bottom:8px}.atlas a{display:block;width:fit-content;padding:5px 0;font-weight:600;overflow-wrap:anywhere}
+.atlas a+a{margin-top:4px}.atlas.compare{background:#f1f5f6;border-color:var(--muted)}
 </style>
 </head>
 <body>
 <header><div class="wrap"><div class="top"><div class="signature"><a class="brand" href="https://www.facade.ru/" target="_blank" rel="noopener"><i></i> FACADE.RU</a><span id="library"></span></div><span id="version" class="version"></span></div>
-<div class="mast"><div><div class="label">Керамогранит / Альбомы технических решений</div><h1>Узлы вентфасадов</h1></div><div class="stats" id="stats"></div></div></div></header>
+<div class="mast"><div><div class="label">Альбомы технических решений / 3D-атлас</div><h1>Узлы вентфасадов</h1></div><div class="stats" id="stats"></div></div></div></header>
 <main class="wrap">
 <div class="filters" id="searchbar">
 <label>Поиск по библиотеке<input id="search" type="search" placeholder="Например, откос, аграфы, КР1" autocomplete="off"></label>
@@ -87,10 +90,18 @@ for(const [k,s] of Object.entries(docs)){
 $('footer').textContent='FACADE.RU · '+db.purpose+' Все чертежи размещены на внешних ресурсах. Параметры для конкретного здания определяет проектировщик.';
 let selected=byid.has(location.hash.slice(1))?location.hash.slice(1):'FR-KG-005';
 function refs(c){return c.refs.filter(r=>!$('source').value||r.source===$('source').value)}
+function sheet(r){
+ return (r.source==='u'?'Стр. ':['a','r'].includes(r.source)?'Лист ':'')+r.sheet;
+}
+function models(c){
+ const note=c.model_note?'<p>'+esc(c.model_note)+'</p>':'';
+ const links=c.models.map(m=>ext(m.url,(m.match==='sheet'?'Открыть в 3D':'Сравнить в 3D')+' · '+m.label));
+ return '<section aria-label="Атлас узлов FACADE.RU" class="atlas'+(note?' compare':'')+'">'+note+links.join('')+'</section>';
+}
 function matches(c,words){
  const rr=refs(c);
  if(!rr.length||($('cat').value&&c.category!==$('cat').value))return false;
- const s=normalize([c.id,c.title,c.summary,c.question,c.answer,c.read,c.caution,...rr.map(r=>[r.note,docs[r.source].label,docs[r.source].publisher,'лист '+r.sheet,'PDF '+r.pdf].join(' '))].join(' '));
+ const s=normalize([c.id,c.title,c.summary,c.question,c.answer,c.read,c.caution,...c.models.map(m=>m.label),...rr.map(r=>[r.note,docs[r.source].label,docs[r.source].publisher,sheet(r),'PDF '+r.pdf].join(' '))].join(' '));
  return words.every(w=>s.includes(w));
 }
 function paint(){
@@ -99,7 +110,7 @@ function paint(){
  if(!rows.some(c=>c.id===selected))selected=rows.length?rows[0].id:'';
  $('count').textContent=rows.length+' из '+cards.length;
  const list=$('list'),el=$('detail');
- list.innerHTML=rows.map(c=>'<button class="item" data-id="'+esc(c.id)+'" aria-current="'+(c.id===selected)+'"><span class="id">'+esc(c.id)+'</span>'+esc(c.title)+'</button>').join('');
+ list.innerHTML=rows.map(c=>'<button class="item" data-id="'+esc(c.id)+'" aria-current="'+(c.id===selected)+'"><span class="id">'+esc(c.id)+' · '+esc(uniq(c.refs.map(r=>docs[r.source].label)).join(' / '))+'</span>'+esc(c.title)+'</button>').join('');
  if(!selected){
   list.innerHTML='<div class="empty">Ничего не найдено</div>';
   el.innerHTML='<h2>Нет совпадений</h2><p>Попробуйте сократить запрос или убрать фильтр по альбому.</p><button class="clear" data-clear>Показать весь указатель</button>';return;
@@ -108,17 +119,17 @@ function paint(){
  const delta=current.getBoundingClientRect().top-list.getBoundingClientRect().top;
  if(delta<0||delta+current.offsetHeight>list.clientHeight)list.scrollTop+=delta-list.clientHeight/3;
  const c=byid.get(selected), rr=refs(c);
- const rowsHtml=rr.map(r=>'<tr><td>'+esc(docs[r.source].label)+'<small>'+(r.source==='u'?'Стр. ':'Лист ')+esc(r.sheet)+'</small></td><td>'+esc(r.note)+'</td><td>'+ext(r.url,'PDF '+r.pdf)+'</td></tr>').join('');
+ const rowsHtml=rr.map(r=>'<tr><td>'+esc(docs[r.source].label)+'<small>'+esc(sheet(r))+'</small></td><td>'+esc(r.note)+'</td><td>'+ext(r.url,'PDF '+r.pdf)+'</td></tr>').join('');
  el.innerHTML='<div class="cardtop"><div class="meta">'+esc(c.id)+'<span>'+esc(c.category)+'</span></div><button class="light" data-jump aria-controls="originals">К первоисточникам ↓</button></div><h2>'+esc(c.title)+'</h2>'+
- '<p class="summary">'+esc(c.summary)+'</p>'+
+ '<p class="summary">'+esc(c.summary)+'</p>'+models(c)+
  '<div class="byline"><p>Разбор подготовлен <strong>'+esc(c.prepared_by)+'</strong> по технической документации производителей.</p>'+
  '<p>'+esc(db.services)+' — '+serviceLink+'</p></div>'+
  '<h3>'+esc(c.question)+'</h3><p>'+esc(c.answer)+'</p>'+
  '<h3>На что смотреть</h3><p>'+esc(c.read)+'</p><div class="note"><strong>Ограничение. </strong>'+esc(c.caution)+'</div>'+
  '<h3 class="relatedTitle">Близкие задачи</h3><div class="tabs">'+c.related.map(k=>'<button data-related="'+esc(k)+'">'+esc(byid.get(k).title)+'</button>').join('')+'</div>'+
- '<p class="sub status">Сверка листов · '+checked+'. Применимость для конкретного объекта не проверялась.</p>'+
+ '<p class="sub status">Обновлено '+checked+'. Применимость для конкретного объекта не проверялась.</p>'+
  '<section id="originals" aria-labelledby="sources-title"><div class="jump"><h3 id="sources-title" tabindex="-1">Первоисточники</h3>'+(rr.length!==c.refs.length?'<button class="light" data-all>Все альбомы ('+c.refs.length+')</button>':'<button class="light" data-reg>Об изданиях ↓</button>')+'</div>'+
- (rr.length!==c.refs.length?'<p class="sub">Фильтр по альбому применён к ссылкам. Пояснения охватывают все варианты карточки.</p>':'')+
+ (rr.length!==c.refs.length?'<p class="sub">Фильтр по альбому применяется только к таблице PDF. Пояснения и 3D относятся ко всей карточке.</p>':'')+
  '<p class="sub">Ссылки открывают оригинальные альбомы. Если виден титульный лист, введите в просмотрщике номер после PDF.</p>'+
  '<table><thead><tr><th>Источник</th><th>Что показано</th><th>Открыть</th></tr></thead><tbody>'+rowsHtml+'</tbody></table></section>'+
  '<button class="mobile clear" data-top>К поиску ↑</button>';

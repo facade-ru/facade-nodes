@@ -4,7 +4,13 @@
 
 Два варианта уступа в плане. Расположение опор там, где меняется вынос облицовки относительно стены.
 
-[Керамогранит](../README.md) / Особые участки · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#особые-участки) / Особые участки · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+Вид сверху показывает поворот облицовки на примере другой системы. Варианты опор VFH Ceramics приведены в PDF.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#primykaniya/keramogranit/perepad/uzel/g1-73/3d-1)** · Grand Line · ФСМ-1 · перепад в плане
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,15 +32,15 @@
 - [Наружный угол с видимым креплением](FR-KG-002.md)
 - [Внутренний угол с видимым креплением](FR-KG-003.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Уступ в плане, вариант 1 | стр. 320 | [стр. 321 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=321) |
-| VFH Ceramics | Уступ в плане, вариант 2 | стр. 321 | [стр. 322 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=322) |
+| VFH Ceramics | Уступ в плане, вариант 1 | Стр. 320 | [стр. 321 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=321) |
+| VFH Ceramics | Уступ в плане, вариант 2 | Стр. 321 | [стр. 322 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=322) |

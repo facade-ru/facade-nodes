@@ -4,7 +4,12 @@
 
 Расположение опор по высоте в многопролётной схеме и поперечное сечение каркаса Heavy.
 
-[Керамогранит](../README.md) / Каркас · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#каркас) / Каркас · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-248/3d-1)** · VFH Ceramics · Heavy · PDF 248
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-237/3d-1)** · VFH Ceramics · горизонтальный разрез Heavy · PDF 237
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,15 +31,15 @@
 - [Кронштейн в торце перекрытия](FR-KG-026.md)
 - [Направляющая между перекрытиями](FR-KG-027.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Вертикальный вид Heavy, многопролётная межэтажная схема | стр. 247 | [стр. 248 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=248) |
-| VFH Ceramics | Горизонтальный вид Heavy, видимые кляммеры | стр. 236 | [стр. 237 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=237) |
+| VFH Ceramics | Вертикальный вид Heavy, многопролётная межэтажная схема | Стр. 247 | [стр. 248 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=248) |
+| VFH Ceramics | Горизонтальный вид Heavy, видимые кляммеры | Стр. 236 | [стр. 237 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=237) |

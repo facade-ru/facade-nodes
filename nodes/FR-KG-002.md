@@ -4,7 +4,13 @@
 
 Варианты наружного угла с уголками, трубой и разными опорами крайних плит.
 
-[Керамогранит](../README.md) / Углы и швы · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#углы-и-швы) / Углы и швы · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+Угловая полка и открытые кляммеры показаны на примере другой системы. Исполнения из трёх альбомов приведены ниже.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#ugly/keramogranit/1/atr-s01-43/3d-1)** · Симплекс-01 · наружный угол с ПК1
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,18 +32,18 @@
 - [Наружный угол с дополнительными профилями](FR-KG-029.md)
 - [Углы при скрытом креплении](FR-KG-030.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VIOLENT-01 | Узел 3.1. Уголок и кляммеры у наружной грани | л. 8.8 | [стр. 41 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=41) |
-| VIOLENT-01 | Узел 3.2. Вариант с уголками по двум граням | л. 8.9 | [стр. 42 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=42) |
-| VIOLENT-01 | Узел 3.3. Показаны труба и болтовое соединение | л. 8.10 | [стр. 43 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=43) |
-| VFH Ceramics | Light, базовый угол при вертикальной схеме | стр. 294 | [стр. 295 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=295) |
-| ГК «Фасадные решения» | Разрез Ж–Ж, вертикально-горизонтальная схема | л. 51 | [стр. 51 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=51) |
+| VIOLENT-01 | Узел 3.1. Уголок и кляммеры у наружной грани | Лист 8.8 | [стр. 41 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=41) |
+| VIOLENT-01 | Узел 3.2. Вариант с уголками по двум граням | Лист 8.9 | [стр. 42 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=42) |
+| VIOLENT-01 | Узел 3.3. Показаны труба и болтовое соединение | Лист 8.10 | [стр. 43 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=43) |
+| VFH Ceramics | Light, базовый угол при вертикальной схеме | Стр. 294 | [стр. 295 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=295) |
+| ГК «Фасадные решения» | Разрез Ж–Ж, вертикально-горизонтальная схема | Лист 51 | [стр. 51 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=51) |

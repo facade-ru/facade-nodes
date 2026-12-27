@@ -4,7 +4,13 @@
 
 Два вертикальных разреза уступа между рядами плит с разным выносом от стены.
 
-[Керамогранит](../README.md) / Особые участки · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#особые-участки) / Особые участки · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+На примере другой системы видно положение отлива на уступе. Исполнения VFH Ceramics приведены в PDF.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#primykaniya/keramogranit/perepad/uzel/g1-72/3d-1)** · Grand Line · ФСМ-1 · перепад по высоте
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,15 +32,15 @@
 - [Цоколь и нижний край фасада](FR-KG-008.md)
 - [Парапет и верхний край фасада](FR-KG-007.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Вертикальное сечение уступа, вариант 1 | стр. 318 | [стр. 319 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=319) |
-| VFH Ceramics | Вертикальное сечение уступа, вариант 2 | стр. 319 | [стр. 320 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=320) |
+| VFH Ceramics | Вертикальное сечение уступа, вариант 1 | Стр. 318 | [стр. 319 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=319) |
+| VFH Ceramics | Вертикальное сечение уступа, вариант 2 | Стр. 319 | [стр. 320 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=320) |

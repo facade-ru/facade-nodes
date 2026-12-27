@@ -4,7 +4,12 @@
 
 Расположение скрытых кляммеров у кромок плит в плане и на вертикальном разрезе.
 
-[Керамогранит](../README.md) / Поле фасада · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#поле-фасада) / Поле фасада · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-240/3d-1)** · VFH Ceramics · кляммер в пропиле · PDF 240
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-251/3d-1)** · VFH Ceramics · вертикальный разрез · PDF 251
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -27,15 +32,15 @@
 - [Скрытое крепление на кляммер-шины](FR-KG-019.md)
 - [Углы при скрытом креплении](FR-KG-030.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Горизонтальный разрез Light, скрытые кляммеры в пропилах | стр. 239 | [стр. 240 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=240) |
-| VFH Ceramics | Вертикальный разрез Light, рядовая схема с пропилами | стр. 250 | [стр. 251 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=251) |
+| VFH Ceramics | Горизонтальный разрез Light, скрытые кляммеры в пропилах | Стр. 239 | [стр. 240 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=240) |
+| VFH Ceramics | Вертикальный разрез Light, рядовая схема с пропилами | Стр. 250 | [стр. 251 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=251) |

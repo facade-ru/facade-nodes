@@ -4,7 +4,12 @@
 
 Обозначение MFT-MF HS на плане и вертикальном сечении рядового участка Light.
 
-[Керамогранит](../README.md) / Каркас · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#каркас) / Каркас · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-244/3d-1)** · VFH Ceramics · Light с MFT-MF HS · PDF 244
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-234/3d-1)** · VFH Ceramics · опорный кронштейн в плане · PDF 234
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,15 +31,15 @@
 - [Межэтажная схема Heavy](FR-KG-020.md)
 - [Стык вертикальных направляющих](FR-KG-023.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | План, опорный кронштейн MFT-MF HS | стр. 233 | [стр. 234 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=234) |
-| VFH Ceramics | Вертикальное сечение, рядовая схема с MFT-MF HS | стр. 243 | [стр. 244 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=244) |
+| VFH Ceramics | План, опорный кронштейн MFT-MF HS | Стр. 233 | [стр. 234 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=234) |
+| VFH Ceramics | Вертикальное сечение, рядовая схема с MFT-MF HS | Стр. 243 | [стр. 244 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=244) |

@@ -4,7 +4,12 @@
 
 Промежуточное крепление шины и её положение у границ соседних рядов облицовки.
 
-[Керамогранит](../README.md) / Поле фасада · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#поле-фасада) / Поле фасада · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-242/3d-1)** · VFH Ceramics · кляммер-шина · PDF 242
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-253/3d-1)** · VFH Ceramics · вертикальный разрез · PDF 253
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -27,15 +32,15 @@
 - [Скрытое крепление плит на аграфы](FR-KG-018.md)
 - [Парапет при скрытом креплении](FR-KG-031.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Горизонтальный разрез Light с фрагментом промежуточного крепления | стр. 241 | [стр. 242 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=242) |
-| VFH Ceramics | Вертикальный разрез Light с кляммер-шинами | стр. 252 | [стр. 253 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=253) |
+| VFH Ceramics | Горизонтальный разрез Light с фрагментом промежуточного крепления | Стр. 241 | [стр. 242 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=242) |
+| VFH Ceramics | Вертикальный разрез Light с кляммер-шинами | Стр. 252 | [стр. 253 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=253) |

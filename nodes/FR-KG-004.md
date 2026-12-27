@@ -4,7 +4,11 @@
 
 Верхняя грань оконного проёма с металлическим или облицованным откосом. Сравнение разрезов над рамой.
 
-[Керамогранит](../README.md) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#окна-и-витражи) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#primykaniya/keramogranit/okna/verh/keram-267/3d-1)** · VFH Ceramics · верхний откос · PDF 267
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -27,19 +31,19 @@
 - [Облицованный откос со скрытым коробом](FR-KG-013.md)
 - [Оконный блок в слое утеплителя](FR-KG-014.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Блок в проёме, Light, стандартный короб, видимые кляммеры | стр. 266 | [стр. 267 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=267) |
-| VIOLENT-01 | Узел 9.1. Верх проёма с нащельником | л. 8.17 | [стр. 50 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=50) |
-| VIOLENT-01 | Узел 9.2. Верх проёма с облицовкой откоса | л. 8.18 | [стр. 51 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=51) |
-| ГК «Фасадные решения» | Д–Д, вертикально-горизонтальная схема | л. 49 | [стр. 49 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=49) |
-| ГК «Фасадные решения» | Д–Д, облегчённая вертикальная схема | л. 62 | [стр. 65 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=65) |
-| ГК «Фасадные решения» | Д–Д, схема крепления в перекрытие | л. 74 | [стр. 77 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=77) |
+| VFH Ceramics | Блок в проёме, Light, стандартный короб, видимые кляммеры | Стр. 266 | [стр. 267 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=267) |
+| VIOLENT-01 | Узел 9.1. Верх проёма с нащельником | Лист 8.17 | [стр. 50 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=50) |
+| VIOLENT-01 | Узел 9.2. Верх проёма с облицовкой откоса | Лист 8.18 | [стр. 51 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=51) |
+| ГК «Фасадные решения» | Д–Д, вертикально-горизонтальная схема | Лист 49 | [стр. 49 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=49) |
+| ГК «Фасадные решения» | Д–Д, облегчённая вертикальная схема | Лист 62 | [стр. 65 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=65) |
+| ГК «Фасадные решения» | Д–Д, схема крепления в перекрытие | Лист 74 | [стр. 77 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=77) |

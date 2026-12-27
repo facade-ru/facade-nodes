@@ -4,7 +4,14 @@
 
 Три грани окна при креплении на аграфы, включая боковой и верхний откосы со стандартным коробом.
 
-[Керамогранит](../README.md) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#окна-и-витражи) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+Крепление плиты и примыкание к окну показаны отдельно. Их сочетание смотрите на разрезах в таблице.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-241/3d-1)** · VFH Ceramics · аграфа · PDF 241
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#primykaniya/keramogranit/okna/bok/keram-254/3d-1)** · VFH Ceramics · боковой откос в проёме · PDF 254
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,16 +33,16 @@
 - [Облицованный откос со скрытым коробом](FR-KG-013.md)
 - [Окно при скрытом креплении в пропилы](FR-KG-010.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Боковой откос, аграфы, стандартный короб | стр. 258 | [стр. 259 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=259) |
-| VFH Ceramics | Над рамой, аграфы, стандартный короб | стр. 270 | [стр. 271 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=271) |
-| VFH Ceramics | Под рамой, аграфы и отлив | стр. 281 | [стр. 282 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=282) |
+| VFH Ceramics | Боковой откос, аграфы, стандартный короб | Стр. 258 | [стр. 259 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=259) |
+| VFH Ceramics | Над рамой, аграфы, стандартный короб | Стр. 270 | [стр. 271 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=271) |
+| VFH Ceramics | Под рамой, аграфы и отлив | Стр. 281 | [стр. 282 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=282) |

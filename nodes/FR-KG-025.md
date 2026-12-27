@@ -4,7 +4,13 @@
 
 Варианты соединения через удлинители VIO.311 и VIO.321 в сравнении с прямым креплением.
 
-[Керамогранит](../README.md) / Каркас · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#каркас) / Каркас · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+Видно, как удлинитель соединяется с кронштейном в другой системе. Детали VIOLENT-01 показаны на чертежах.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/2/atr-s01-9/3d-1)** · Симплекс-01 · кронштейн с удлинителем
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -25,16 +31,16 @@
 - [Фиксированное и подвижное крепление](FR-KG-024.md)
 - [Опорный кронштейн MFT-MF HS](FR-KG-022.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VIOLENT-01 | Верхний вид с VIO.311, нижний с VIO.321 | л. 4.4 | [стр. 17 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=17) |
-| VIOLENT-01 | Сравнение с VIO.111 без удлинителя | л. 4.1 | [стр. 14 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=14) |
-| VIOLENT-01 | Сравнение с VIO.121 без удлинителя | л. 4.2 | [стр. 15 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=15) |
+| VIOLENT-01 | Верхний вид с VIO.311, нижний с VIO.321 | Лист 4.4 | [стр. 17 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=17) |
+| VIOLENT-01 | Сравнение с VIO.111 без удлинителя | Лист 4.1 | [стр. 14 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=14) |
+| VIOLENT-01 | Сравнение с VIO.121 без удлинителя | Лист 4.2 | [стр. 15 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=15) |

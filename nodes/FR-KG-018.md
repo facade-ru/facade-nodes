@@ -4,7 +4,12 @@
 
 Связь аграфы с горизонтальным профилем. На одном виде видно крепление профиля, на другом — ряды плит.
 
-[Керамогранит](../README.md) / Поле фасада · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#поле-фасада) / Поле фасада · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-241/3d-1)** · VFH Ceramics · аграфа · PDF 241
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-252/3d-1)** · VFH Ceramics · вертикальный разрез · PDF 252
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -27,15 +32,15 @@
 - [Углы при скрытом креплении](FR-KG-030.md)
 - [Парапет при скрытом креплении](FR-KG-031.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Горизонтальный разрез Light, фрагмент с профилем | стр. 240 | [стр. 241 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=241) |
-| VFH Ceramics | Вертикальный разрез Light, рядовое исполнение на аграфах | стр. 251 | [стр. 252 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=252) |
+| VFH Ceramics | Горизонтальный разрез Light, фрагмент с профилем | Стр. 240 | [стр. 241 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=241) |
+| VFH Ceramics | Вертикальный разрез Light, рядовое исполнение на аграфах | Стр. 251 | [стр. 252 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=252) |

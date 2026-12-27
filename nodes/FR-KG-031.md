@@ -4,7 +4,16 @@
 
 Верхний ряд под парапетной крышкой при креплении плит в пропилы, на аграфы и на кляммер-шины.
 
-[Керамогранит](../README.md) / Парапет и цоколь · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#парапет-и-цоколь) / Парапет и цоколь · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+Парапет показан на примере «Симплекс-К». Для VFH Ceramics доступны отдельные модели креплений и разрезы верхнего ряда в PDF.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#parapet/keramogranit/1/atr-sc-33/3d-1)** · Симплекс-К · парапет при скрытом креплении
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-240/3d-1)** · VFH Ceramics · кляммер в пропиле · PDF 240
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-241/3d-1)** · VFH Ceramics · аграфа · PDF 241
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-242/3d-1)** · VFH Ceramics · кляммер-шина · PDF 242
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -27,16 +36,16 @@
 - [Скрытое крепление плит на аграфы](FR-KG-018.md)
 - [Скрытое крепление на кляммер-шины](FR-KG-019.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Парапет, Light, кляммеры в пропилах | стр. 309 | [стр. 310 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=310) |
-| VFH Ceramics | Парапет, Light, аграфы | стр. 310 | [стр. 311 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=311) |
-| VFH Ceramics | Парапет, Light, кляммер-шины | стр. 311 | [стр. 312 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=312) |
+| VFH Ceramics | Парапет, Light, кляммеры в пропилах | Стр. 309 | [стр. 310 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=310) |
+| VFH Ceramics | Парапет, Light, аграфы | Стр. 310 | [стр. 311 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=311) |
+| VFH Ceramics | Парапет, Light, кляммер-шины | Стр. 311 | [стр. 312 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=312) |

@@ -4,7 +4,14 @@
 
 Боковой откос, верх проёма и отлив для плит со скрытыми кляммерами в пропилах.
 
-[Керамогранит](../README.md) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#окна-и-витражи) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+Крепление плиты и примыкание к окну показаны отдельно. Их сочетание смотрите на разрезах в таблице.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-240/3d-1)** · VFH Ceramics · кляммер в пропиле · PDF 240
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#primykaniya/keramogranit/okna/bok/keram-254/3d-1)** · VFH Ceramics · боковой откос в проёме · PDF 254
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,16 +33,16 @@
 - [Окно при креплении плит на аграфы](FR-KG-011.md)
 - [Окно при креплении на кляммер-шины](FR-KG-012.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Боковая грань проёма, стандартный короб, пропилы | стр. 257 | [стр. 258 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=258) |
-| VFH Ceramics | Верхняя грань проёма, стандартный короб, пропилы | стр. 269 | [стр. 270 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=270) |
-| VFH Ceramics | Под рамой, металлический отлив, пропилы | стр. 280 | [стр. 281 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=281) |
+| VFH Ceramics | Боковая грань проёма, стандартный короб, пропилы | Стр. 257 | [стр. 258 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=258) |
+| VFH Ceramics | Верхняя грань проёма, стандартный короб, пропилы | Стр. 269 | [стр. 270 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=270) |
+| VFH Ceramics | Под рамой, металлический отлив, пропилы | Стр. 280 | [стр. 281 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=281) |

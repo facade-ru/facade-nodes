@@ -4,7 +4,14 @@
 
 Разрезы верхнего завершения фасада. Положение парапетной крышки относительно верхней плиты и теплоизоляции.
 
-[Керамогранит](../README.md) / Парапет и цоколь · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#парапет-и-цоколь) / Парапет и цоколь · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+Для сравнения показаны два примыкания к парапету из другой системы.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#parapet/keramogranit/1/atr-s01-33/3d-1)** · Симплекс-01 · утепление изнутри
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#parapet/keramogranit/1/atr-s01-34/3d-1)** · Симплекс-01 · внутренний фартук
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,18 +33,18 @@
 - [Парапет при скрытом креплении](FR-KG-031.md)
 - [Верхний откос окна](FR-KG-004.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| ГК «Фасадные решения» | Л–Л, вертикально-горизонтальная схема | л. 53 | [стр. 54 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=54) |
-| ГК «Фасадные решения» | Л–Л, серия с креплением в перекрытие по штампу | л. 76 | [стр. 79 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=79) |
-| VFH Ceramics | Light, вертикальная схема, крышка парапета | стр. 307 | [стр. 308 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=308) |
-| VFH Ceramics | Light, горизонтальная схема, крышка парапета | стр. 308 | [стр. 309 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=309) |
-| VIOLENT-01 | Узел 6. Верхнее примыкание, парапет | л. 8.13 | [стр. 46 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=46) |
+| ГК «Фасадные решения» | Л–Л, вертикально-горизонтальная схема | Лист 53 | [стр. 54 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=54) |
+| ГК «Фасадные решения» | Л–Л, серия с креплением в перекрытие по штампу | Лист 76 | [стр. 79 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=79) |
+| VFH Ceramics | Light, вертикальная схема, крышка парапета | Стр. 307 | [стр. 308 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=308) |
+| VFH Ceramics | Light, горизонтальная схема, крышка парапета | Стр. 308 | [стр. 309 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=309) |
+| VIOLENT-01 | Узел 6. Верхнее примыкание, парапет | Лист 8.13 | [стр. 46 ↗](https://rosfas.ru/wp-content/uploads/2026/04/albom-tehnicheskih-reshenij-alyuminievaya-podsistema-dlya-krepleniya-keramogranita.pdf#page=46) |

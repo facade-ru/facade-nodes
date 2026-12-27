@@ -4,7 +4,13 @@
 
 Боковая грань, верх и отлив у витража, установленного в проёме. Примеры серии Light.
 
-[Керамогранит](../README.md) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#окна-и-витражи) / Окна и витражи · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#primykaniya/keramogranit/vitrazhi/bok/keram-265/3d-1)** · VFH Ceramics · боковой откос · PDF 265
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#primykaniya/keramogranit/vitrazhi/verh/keram-277/3d-1)** · VFH Ceramics · верхний откос · PDF 277
+- **[Открыть в 3D ↗](https://www.facade.ru/atlas-uzlov/#primykaniya/keramogranit/vitrazhi/otliv/keram-285/3d-1)** · VFH Ceramics · отлив · PDF 285
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,16 +32,16 @@
 - [Боковой откос окна](FR-KG-005.md)
 - [Оконный блок в слое утеплителя](FR-KG-014.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Боковая грань витража, Light | стр. 264 | [стр. 265 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=265) |
-| VFH Ceramics | Верхняя грань витража, Light | стр. 276 | [стр. 277 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=277) |
-| VFH Ceramics | Отлив у витража, Light | стр. 284 | [стр. 285 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=285) |
+| VFH Ceramics | Боковая грань витража, Light | Стр. 264 | [стр. 265 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=265) |
+| VFH Ceramics | Верхняя грань витража, Light | Стр. 276 | [стр. 277 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=277) |
+| VFH Ceramics | Отлив у витража, Light | Стр. 284 | [стр. 285 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=285) |

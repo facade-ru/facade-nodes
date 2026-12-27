@@ -4,7 +4,13 @@
 
 Разрыв в основании и облицовке на виде сверху. Отличия от стыка металлических профилей.
 
-[Керамогранит](../README.md) / Углы и швы · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#углы-и-швы) / Углы и швы · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+Пример из другой системы показывает разрыв горизонтальных направляющих. Полный разрез основания приведён в первоисточниках.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/4/a1-73/3d-1)** · Альт-Фасад-01 · вертикальный деформационный шов
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,16 +32,16 @@
 - [Рядовой участок с видимыми кляммерами](FR-KG-001.md)
 - [Перепад плоскостей в плане](FR-KG-034.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Вертикальная схема Light, основной вид | стр. 312 | [стр. 313 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=313) |
-| VFH Ceramics | Горизонтальная схема Light, видимые кляммеры | стр. 313 | [стр. 314 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=314) |
-| ГК «Фасадные решения» | Вид сверху, лист 55, первое вхождение | л. 55 | [стр. 56 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=56) |
+| VFH Ceramics | Вертикальная схема Light, основной вид | Стр. 312 | [стр. 313 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=313) |
+| VFH Ceramics | Горизонтальная схема Light, видимые кляммеры | Стр. 313 | [стр. 314 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=314) |
+| ГК «Фасадные решения» | Вид сверху, лист 55, первое вхождение | Лист 55 | [стр. 56 ↗](https://atr1.ru/wp-content/uploads/2025/05/ATR-Keramogranit-GK-Fasadnye-resheniya.pdf#page=56) |

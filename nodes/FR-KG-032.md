@@ -4,7 +4,14 @@
 
 Проход трубы через облицовку. Сопоставление вертикальной и горизонтальной схем каркаса у отверстия.
 
-[Керамогранит](../README.md) / Особые участки · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#особые-участки) / Особые участки · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+В 3D можно сравнить каркасы до устройства отверстия. Сам проход трубы показан только на страницах 316 и 318 альбома.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-243/3d-1)** · VFH Ceramics · вертикальная схема каркаса · PDF 243
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/1/keram-250/3d-1)** · VFH Ceramics · горизонтальная схема каркаса · PDF 250
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,15 +33,15 @@
 - [Горизонтальная схема Light](FR-KG-021.md)
 - [Перепад плоскостей по высоте](FR-KG-033.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Light, вертикальная схема, видимые кляммеры | стр. 315 | [стр. 316 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=316) |
-| VFH Ceramics | Light, горизонтальная схема, видимые кляммеры | стр. 317 | [стр. 318 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=318) |
+| VFH Ceramics | Light, вертикальная схема, видимые кляммеры | Стр. 315 | [стр. 316 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=316) |
+| VFH Ceramics | Light, горизонтальная схема, видимые кляммеры | Стр. 317 | [стр. 318 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=318) |

@@ -4,7 +4,14 @@
 
 Наружный угол с дополнительными профилями MFT-ST и MFT-PHC. Два варианта смещения кронштейнов.
 
-[Керамогранит](../README.md) / Углы и швы · [К первоисточникам ↓](#первоисточники)
+[Узлы вентфасадов](../README.md#углы-и-швы) / Углы и швы · [К первоисточникам ↓](#первоисточники)
+
+## Атлас узлов FACADE.RU
+
+Пример усиления угла и профиль MFT-PHC показаны отдельно. Положение дополнительных профилей VFH Ceramics смотрите на чертежах.
+
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#ugly/keramogranit/1/atr-s01-43/3d-1)** · Симплекс-01 · угловая полка ПК1
+- **[Сравнить в 3D ↗](https://www.facade.ru/atlas-uzlov/#pole/keramogranit/3/keram-206/3d-1)** · VFH Ceramics · горизонтальный MFT-PHC на MFT-T · PDF 206
 
 Разбор подготовлен **FACADE.RU** по технической документации производителей.
 
@@ -26,17 +33,17 @@
 - [Внутренний угол с видимым креплением](FR-KG-003.md)
 - [Перепад плоскостей в плане](FR-KG-034.md)
 
-> Справочный указатель. Сверены адреса и содержание листов. Применимость для объекта, расчёты и актуальность разрешительной документации не проверялись.
+> Справочный указатель. Модели показывают устройство узла в упрощённом виде. Размеры и марки деталей сверяйте по чертежам. Применимость для объекта и актуальность разрешительной документации не проверялись.
 
 ## Первоисточники
 
-[Издания и контрольные суммы](../SOURCES.md) · Сверка 16.12.2026.
+[Издания и контрольные суммы](../SOURCES.md) · Сверка 27.12.2026.
 
-Ссылки открывают оригинальные альбомы. Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
+Если открылся титульный лист, введите в просмотрщике номер из колонки PDF.
 
-| Система или источник | Что показано | Лист или стр. издания | PDF |
+| Система или источник | Что показано | В издании | PDF |
 | --- | --- | ---: | ---: |
-| VFH Ceramics | Light, вертикальная схема с дополнительными профилями | стр. 291 | [стр. 292 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=292) |
-| VFH Ceramics | Light, смещение кронштейнов с MFT-ST | стр. 296 | [стр. 297 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=297) |
-| VFH Ceramics | Light, MFT-ST, второй вариант | стр. 297 | [стр. 298 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=298) |
-| VFH Ceramics | Light, дополнительные профили MFT-PHC | стр. 299 | [стр. 300 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=300) |
+| VFH Ceramics | Light, вертикальная схема с дополнительными профилями | Стр. 291 | [стр. 292 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=292) |
+| VFH Ceramics | Light, смещение кронштейнов с MFT-ST | Стр. 296 | [стр. 297 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=297) |
+| VFH Ceramics | Light, MFT-ST, второй вариант | Стр. 297 | [стр. 298 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=298) |
+| VFH Ceramics | Light, дополнительные профили MFT-PHC | Стр. 299 | [стр. 300 ↗](https://www.u-tech.ru/upload/tekhnicheskaya-dokumentatsiya/tipovye-albomy/konstrukciya-navesnoj-fasadnoj-sistemy-utech-s-vozdushnym-zazorom-vfh-ceramics.pdf#page=300) |
